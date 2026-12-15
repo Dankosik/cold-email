@@ -12,7 +12,7 @@ With the [skills CLI](https://github.com/vercel-labs/skills), run the following 
 npx skills add Dankosik/cold-email
 ```
 
-For a global installation, add `-g`. You can also use [SKILL.md](SKILL.md) on its own. It contains the full instructions.
+For a global installation, add `-g`. You can also use [SKILL.md](SKILL.md) on its own. For the optional team review, keep [WORKFLOW.md](WORKFLOW.md) alongside it.
 
 ## Try it
 
@@ -41,6 +41,21 @@ At Oakfield, getting 240 more trays back would cover the subscription. The opera
 The reader makes two comparisons. They judge the sender against people they already know in the field. Then they weigh the offer against keeping things as they are. A fact that earns another minute of attention may still leave them with no reason to reply.
 
 The skill helps the agent choose evidence for that particular reader, explain the economics in the email itself, and ask for a next step the evidence supports. It drafts text and leaves sending to you.
+
+## Ask for a team review
+
+For a high-stakes pitch, you can ask an agent that supports subagents to follow [WORKFLOW.md](WORKFLOW.md). Try it with the nursery example above or with a draft of your own.
+
+```text
+Use cold-email and its WORKFLOW.md for a team review.
+Give each agent a fresh context. Tell me whether to reach out,
+to whom and with what offer. If it's worth writing, give me
+the subject and the complete first email. Leave sending to me.
+```
+
+One author writes the whole email. A simulated reader sees the subject and then one sentence at a time, recording where they lose interest or need an answer. A separate reviewer checks the offer and its promises against your source material. One editor decides what to change.
+
+The reader can flag a misunderstanding before you send. Only real recipients can tell you whether they would reply.
 
 ## License
 
