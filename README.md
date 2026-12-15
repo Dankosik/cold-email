@@ -53,11 +53,15 @@ to whom and with what offer. If it's worth writing, give me
 the subject and the complete first email. Leave sending to me.
 ```
 
+If you have order logs or past examples, say what you can share with the buyer. An analyst can look for evidence you overlooked. Suppose seven edits to an order of 156 name strips affected five names. If only those five went back for approval, the other 151 approvals stood. A buyer who usually reopens the entire order can see how much work that preserves.
+
 Each author drafts a complete email. If you have genuinely different offers, independent authors can explore them in parallel. For example, a publisher could buy one chapter translation before a book fair or order short excerpts as requests come in. Two simulated buyers compare the options. The editor gets the reason for the choice, such as having time to review the translation before the fair.
 
 A fresh reader sees the subject and then one sentence at a time, recording where they lose interest or need an answer. A separate reviewer checks the deal against your source material. One editor brings the readings together.
 
-If a specific problem remains, the team can try one more revision. For example, the first line might repeat what the buyer already knows. The editor can move up a detail the buyer would recognize as hard to match. A new reader compares the openings before seeing the full emails. A change has to help the reader and hold up to a separate check of the terms and evidence.
+You can ask the team to check the opening. A separate reader sees just the subject, greeting and first two sentences. What would they already trust this sender to do? A reviewer checks whether the evidence supports that judgment. A buyer can trust you with difficult work and still prefer to do it in-house.
+
+If a specific problem remains, the team can try one more revision, including a change to the subject and opening together. A change has to help the reader and hold up to a separate check of the terms and evidence.
 
 The reader can flag a misunderstanding before you send. Only real recipients can tell you whether they would reply.
 
