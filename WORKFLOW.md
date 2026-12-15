@@ -5,16 +5,26 @@ a first email. You own the answer. Keep the work local to this task. Never send
 the email. Give each agent only its own brief and inputs in a fresh context.
 Do not pass along this workflow or the planning conversation.
 
-## Get one whole draft
+## Choose the offer
 
-Give an author the skill, the user's actual request and the source material.
-Ask for the recommendation and, when warranted, a subject and complete email.
-If the user supplied a draft worth testing as it stands, you can start there.
+Start with the user's draft or give an author the skill, request and sources.
+Ask whether to write and, if so, for a subject and complete email.
 
-If the advice is to wait, check the reason against the source. When it holds,
-explain what would change the decision and stop. If the buyer, offer and
-terms are already clear and the message answers a direct request, a single
-editor may be enough.
+If the user left the offer open, look for a real choice. What would the
+buyer pay, do or risk differently? A small commitment might settle a doubt.
+A larger one might solve a problem the small one leaves in place. For each
+promising alternative within the stated terms, give an independent author
+the same inputs and that option to explore. Keep drafts separate.
+
+Check the offers against the sources. If none makes sense, explain what
+would change that and stop. For a straightforward answer to a direct
+request, a single editor may be enough.
+
+If several viable drafts offer the same buyer different deals, give two
+fresh readers the buyer context described below. Show the emails in
+opposite orders, hiding the authors' advice and which draft came first.
+Ask which, if any, they'd pursue and why. Keep a sound original unless
+both prefer the same alternative. Save the reason for the choice.
 
 ## Get two independent readings in parallel
 
@@ -49,19 +59,55 @@ draft, including the advice. Keep the reader's reactions out.
 
 ## Give one editor the whole letter
 
-Give a fresh editor the skill, request, sources, original draft and both
-readings. Keep the source separate from suggestions.
+Give a fresh editor the skill, request, sources, chosen draft and both
+readings. If readers chose between offers, pass on the reason for their
+choice. When they drew a useful conclusion on their own, keep the facts
+that let them reach it. Keep facts separate from suggestions.
 
 > Own the final answer. Follow the reader from the subject to the last line.
 > At each turn, does the next sentence answer the question the reader has
 > right then? Where the two readings diverge, decide what the buyer can
 > legitimately conclude. A later explanation may have arrived too late.
 > A more exciting opening may promise what the offer can't deliver.
+> If the reader can use the idea on their own, what would they still
+> gain by replying to this sender? Don't withhold useful information
+> just to get a reply.
 >
 > Change whatever earns a better decision, including the offer or the
 > decision to write. Keep one voice. Preserve the draft wherever the change
 > would make no practical difference. Return the advice and, if warranted,
 > the complete email. You may keep the original in full.
+
+## Try one more edit only for a specific problem
+
+If a consequential doubt remains that better writing could resolve, save
+the current version. Repeat the reader exercise in a fresh context. Give
+a new editor that reaction, the current answer, the skill and the original
+inputs. Allow one revision.
+
+**If the opening costs the reader's attention.** A polite reminder of
+their own problem may tell them nothing new. If a stronger reason to
+read lies further down, let the editor try a different opening. Keep
+the subject, greeting, deal and rest of the email intact, moving
+evidence as needed to avoid repetition.
+
+> After the greeting the reader is already comparing you with people
+> they know. What fact could they recognize as hard to match at their
+> scale, for this offer? Try it first, then answer the question it raises.
+> A direct answer to an urgent request may matter more. Preserve what
+> was actually observed, including the conditions that made it possible.
+
+**Compare only if the email changed.** If the facts rule out writing,
+give the user that advice. Otherwise, hide which came first. Give a new
+reader the same buyer context. For an opening edit, ask which beginning
+they'd keep reading before revealing the rest. Then compare both complete
+emails. What would they understand or do differently?
+
+Separately, have a new deal reviewer compare the full answers against the
+sources. A stronger opening earns its place only if the buyer can still
+judge the deal and has just as much reason to act. Replace a sound original
+only if the reader benefits and the revision preserves accuracy and
+commercial viability. On a tie, keep the original. End the editing cycle here.
 
 ## Check the version that will actually be used
 
@@ -69,6 +115,10 @@ Compare the final subject, advice and email with the sources yourself.
 A draft review cannot catch a claim introduced during editing. For a
 consequential claim, a fresh checker can compare just the finished answer
 with the sources and flag the smallest unsupported span.
+
+Check the verbs as well as the numbers. Files received may outnumber files
+checked. A target can sound like a result. When shortening or moving a
+claim, keep the conditions that make it true.
 
 Resolve actual discrepancies. Preserve the distinction between an observation,
 a calculation, a proposal and a commitment. Confirm that any promised attachment
