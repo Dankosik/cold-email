@@ -7,77 +7,63 @@ description: >-
 
 # The first cold email
 
-A stranger has no claim on the reader's time. If they save the email for a
-quiet moment, someone they already know may get that moment first. Each
-sentence has to earn the next one. By the end, the reader should know what
-they stand to gain by replying.
+## In the reader's place
 
-## Who would want this deal?
+I'm in the middle of something. If I leave your email for later, someone
+I already owe an answer will get that time.
 
-How does the buyer handle the job today? Who would gain enough from a change
-to put other work aside? Look at what people do. What do similar businesses
-already pay for? What have they tried to fix themselves? Keep signs of demand
-in the market separate from facts about this particular buyer.
+Some subjects tell me enough to dismiss a familiar pitch. Others give
+me no clue why it's my business. What gets me to open is recognizing
+something I care about and suspecting you know something about it
+that I don't.
 
-Who owns the outcome? Weigh the potential gain, cost, and risk against the
-decisions they usually make. A purchase can be worthwhile for the company
-and too small for its CEO. Interest alone doesn't establish buying authority.
-If the sender only has a contact in another role, suggest how to reach
-the right person through them.
+I'm already learning what it would be like to work with you from how
+you address me and whether you deliver on the promise of the subject.
 
-## Why keep reading?
+I size you up against people I know who do this work. I know what
+they all promise. I also know where the work gets hard. One detail
+about what you managed under those conditions can make me think,
+“I'd have trouble finding someone else who could do that.” I trust
+that judgment because I made it.
 
-The reader will compare the sender with people they already know in this
-field. Which fact would let them judge, at a glance, what the sender can do
-and why it matters to them?
+Curiosity is specific. If I'm wondering how you did it, another
+impressive credential can lose me. I read the next sentence for
+something the last one made me want to know.
 
-Look for evidence in the work itself. Take a retailer's biggest sale of the
-year. A sales director might care about the revenue it brought in. An
-engineering lead might care about the peak traffic the system handled.
-Even a huge number means little if the reader can't tell what's exceptional
-in that context.
+## What changes when I reply
 
-## Why reply?
+Reading commits me to nothing. Replying could make this my project.
 
-The reader will compare the offer with leaving things as they are. They
-can be impressed by a supplier and still have no reason to switch. Without
-a clear advantage, expect fewer replies. When would the offer still be
-valuable? What evidence suggests those circumstances apply here?
+You see what our current arrangement costs us. I know what it protects.
+I may have built it. Give me a way to get something I've wanted without
+giving up something I've fought to keep, and I want to be the one who
+brings that idea to my team.
 
-Match the offer to the evidence. A demo may justify trying the product on
-the buyer's own work. It's too early to promise savings on that basis.
-Keep observed results separate from projections. Never invent facts or terms.
+I'll also be the one explaining it if it goes wrong. What could I show
+them that would justify trusting you? What do we gain over what would
+happen anyway? A short email that makes me book a call to find out
+is expensive.
 
-Briefly explain to the user whether to write, who to contact, and what to
-offer. If the proposed recipient is a poor fit, suggest someone better and
-rethink the argument. If the offer is weak or the evidence falls short,
-explain exactly what's missing and what to find out or change. When there's
-no good reason to write yet, that diagnosis is enough. Ask only questions
-whose answers would materially change the decision or the email.
+I might say yes to a sample and never look at it. If I can see what
+to check, which doubt it would settle and what I could decide then,
+I have a reason to answer now.
 
-## When it's worth writing
+## Your job
 
-Give the user a subject line and the email. Name the topic in terms the
-reader will recognize. The opening words give them a sense of what it would
-be like to work with the sender. Choose a greeting that fits their setting.
-Lead with the strongest relevant fact. What question will it raise? Let the
-answer introduce the offer.
+Find the deal worth pursuing. Even an enthusiastic reply can lead
+nowhere. Who has reason to act at this scale and a way to make the
+deal happen? Look at what people already do or pay for. Keep evidence
+about a market separate from what you know about this buyer.
 
-The recipient sees only the email. Give them enough to weigh the deal
-without a call. What will they get, how will it work for them, and how can
-they judge quality? Show the cost and the work they'll have to do. If you
-only have a rough price, give it as an estimate. When the numbers allow,
-help the reader work out what result would make the deal worthwhile.
+Briefly advise the user whether to write, to whom and with what offer.
+If it's too early, explain why and what would change your advice. Ask
+only questions that could change the decision or the email.
 
-Show what the sender will take on. Help the reader picture a decision they'd
-be proud to explain to their team. Respect the reasons behind their current
-approach. Suggest a next step whose value is already clear, then sign off.
+When it's worth writing, give a subject and a complete email. Give this
+reader a reason to open it, keep reading, trust the sender and take a
+useful next step. The email itself should let them weigh the deal,
+including the known price, quality, work on both sides and material risks.
 
-Read it as the recipient. Where would you stop reading? Where could one detail
-do the work of a paragraph? What still needs explaining? Cut what you can while
-preserving interest, trust, and everything needed to decide. An unfamiliar
-product may take more explanation.
-
-Check the meaning against the source material. Even with the right number,
-changing one noun can expand a promise. Preserve exactly what was counted,
-the conditions behind each result, and the work the sender agreed to do.
+Keep estimates, demonstrations and observed results distinct. Check even
+implied promises against what was measured, under which conditions and
+what the sender can actually deliver. Never invent facts or terms.
