@@ -7,8 +7,19 @@ Do not pass along this workflow or the planning conversation.
 
 ## Choose the offer
 
+When the supplied records could change the offer or how the buyer sees
+the sender, a separate analyst can examine them with the request.
+
+> What would this buyer hesitate to trust a stranger with? What do the
+> records establish that the seller hasn't said? Check the units,
+> overlaps and exceptions. What did the customer avoid having to redo?
+> Could an ordinary supplier report the same result for an easier reason?
+> Give the author the strongest supported finding, its source and its
+> limits, or say you found nothing stronger. Don't write the email.
+
 Start with the user's draft or give an author the skill, request and sources.
-Ask whether to write and, if so, for a subject and complete email.
+Pass along any finding as a suggestion to verify. Respect disclosure
+limits. Ask whether to write and, if so, for a subject and complete email.
 
 If the user left the offer open, look for a real choice. What would the
 buyer pay, do or risk differently? A small commitment might settle a doubt.
@@ -60,11 +71,14 @@ draft, including the advice. Keep the reader's reactions out.
 ## Give one editor the whole letter
 
 Give a fresh editor the skill, request, sources, chosen draft and both
-readings. If readers chose between offers, pass on the reason for their
-choice. When they drew a useful conclusion on their own, keep the facts
-that let them reach it. Keep facts separate from suggestions.
+readings. Include any analyst's note as a suggestion to verify, even
+when the user supplied the draft. If readers chose between offers, pass
+on their reason. Preserve the facts that let them reach that conclusion.
 
 > Own the final answer. Follow the reader from the subject to the last line.
+> Could the subject show a telling detail and the opening explain it?
+> Make clear whose experience it was. A reader who opens out of concern
+> for their own order may feel misled by a story about someone else's.
 > At each turn, does the next sentence answer the question the reader has
 > right then? Where the two readings diverge, decide what the buyer can
 > legitimately conclude. A later explanation may have arrived too late.
@@ -78,30 +92,53 @@ that let them reach it. Keep facts separate from suggestions.
 > would make no practical difference. Return the advice and, if warranted,
 > the complete email. You may keep the original in full.
 
+## Check what the buyer would trust the sender to do
+
+Use this check on request or when the buyer might miss or overestimate
+a capability that matters. Asking about trust can influence the decision
+to reply. Give a separate fresh reader only the buyer context, subject,
+greeting and first two substantive sentences. Show one version per reader.
+
+> What, if anything, would you trust this sender to take on that you
+> wouldn't routinely entrust to an ordinary supplier? What words gave
+> you that impression? It's fine to say nothing yet or only routine work.
+
+Give an independent reviewer that fragment, the reaction and the sources.
+Count trust beyond routine work only if the fragment and sources both
+support the specific responsibility named. Curiosity about a sample
+alone doesn't qualify. Correct false impressions where they arise.
+Keep this judgment separate from willingness to reply. For a simple
+order, price and availability may be enough.
+
+If the user asks for the result, report the task, the words that prompted
+the inference and whether it holds up. Identify which version was read.
+
 ## Try one more edit only for a specific problem
 
 If a consequential doubt remains that better writing could resolve, save
-the current version. Repeat the reader exercise in a fresh context. Give
-a new editor that reaction, the current answer, the skill and the original
+the current version. Use the opening check above if it addresses that
+doubt. Otherwise repeat the reader exercise in a fresh context. Give a
+new editor the findings, the current answer, the skill and the original
 inputs. Allow one revision.
 
 **If the opening costs the reader's attention.** A polite reminder of
 their own problem may tell them nothing new. If a stronger reason to
-read lies further down, let the editor try a different opening. Keep
-the subject, greeting, deal and rest of the email intact, moving
-evidence as needed to avoid repetition.
+read lies further down, let the editor try it in the subject or the first
+lines. Keep any wording the user fixed. Preserve the deal and the rest of
+the email, moving evidence as needed to avoid repetition.
 
 > After the greeting the reader is already comparing you with people
 > they know. What fact could they recognize as hard to match at their
-> scale, for this offer? Try it first, then answer the question it raises.
+> scale, for this offer? Let the next sentence answer the question it raises.
 > A direct answer to an urgent request may matter more. Preserve what
 > was actually observed, including the conditions that made it possible.
 
 **Compare only if the email changed.** If the facts rule out writing,
 give the user that advice. Otherwise, hide which came first. Give a new
-reader the same buyer context. For an opening edit, ask which beginning
-they'd keep reading before revealing the rest. Then compare both complete
-emails. What would they understand or do differently?
+reader the same buyer context. If the subjects differ, ask which, if any,
+they'd open and why before showing the first lines. For an opening edit,
+ask which they'd keep reading before revealing the rest. Then compare
+both complete emails. What would they understand or do differently?
 
 Separately, have a new deal reviewer compare the full answers against the
 sources. A stronger opening earns its place only if the buyer can still
@@ -112,9 +149,11 @@ commercial viability. On a tie, keep the original. End the editing cycle here.
 ## Check the version that will actually be used
 
 Compare the final subject, advice and email with the sources yourself.
-A draft review cannot catch a claim introduced during editing. For a
-consequential claim, a fresh checker can compare just the finished answer
-with the sources and flag the smallest unsupported span.
+A draft review cannot catch a claim introduced during editing. If a
+revision introduces or strengthens a consequential claim, have a fresh
+checker verify it against the sources, including any calculation and what
+the subject alone implies. Reuse the independent deal check if it covered
+this exact version.
 
 Check the verbs as well as the numbers. Files received may outnumber files
 checked. A target can sound like a result. When shortening or moving a
